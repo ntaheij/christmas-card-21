@@ -182,8 +182,7 @@ function addText(event) {
 		get: (searchParams, prop) => searchParams.get(prop),
 	});
 	var currentName = params.y;
-	var decodedName = atob(currentName)
-	console.log(currentName, decodedName)
+	var decodedName = atob(currentName);
 
 	// Text
 	var txt = new createjs.Text();
