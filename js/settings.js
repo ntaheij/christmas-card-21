@@ -19,7 +19,7 @@ var logo_y = -15; // Logo position corrections by Y (in pixels)
 var logo_scale = 43; // Logo sale factor (in percents)
 
 // Greeting text settings
-var textbox_message = "Dear #NAME#!\nPut this card in your pocket and Christmas mood always will be with you. Be happy and keep smiling!\nxxx Nathalie & Noah"; // Use \n as line break
+var textbox_message = "Dear #NAME#!\nPut this card in your pocket and Christmas mood always will be with you. Be happy and keep smiling!\n#GREETINGS#"; // Use \n as line break
 var textbox_font = "normal 27px miso-regular"; // Font face settings
 var textbox_color = "#DBF5FF"; // Greeting text color
 var textbox_x = 0; // Greeting textbox position by X (in pixels)

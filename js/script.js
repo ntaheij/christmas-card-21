@@ -181,15 +181,16 @@ function addText(event) {
 	const params = new Proxy(new URLSearchParams(window.location.search), {
 		get: (searchParams, prop) => searchParams.get(prop),
 	});
-	var currentName = params.y;
-	var decodedName = atob(currentName);
+	console.log(params)
+	var decodedName = params.y ? atob(params.y) : (params.name ? params.name : "Friend");
+	var decodedGreetings = params.z ? atob(params.z) : (params.greetings ? params.greetings : "- Nathalie & Noah")
 
 	// Text
 	var txt = new createjs.Text();
 	txt.font = textbox_font;
 	txt.color = textbox_color;
 	txt.alpha = "1";
-	txt.text = textbox_message.replace("#NAME#", decodedName);
+	txt.text = textbox_message.replace("#NAME#", decodedName).replace("#GREETINGS#", decodedGreetings);
 	txt.lineWidth = textbox_linewidth;
 	txt.lineHeight = textbox_lineheight;
 	txt.textBaseline = textbox_baseline;
